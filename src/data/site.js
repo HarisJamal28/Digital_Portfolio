@@ -2,7 +2,7 @@ export const site = {
   name: "Haris Jamal Khan",
   role: "Frontend Developer & LMS Consultant",
   tagline: "I build responsive web apps and keep university learning platforms running smoothly.",
-  photo: "/haris.png",
+  photo: `${import.meta.env.BASE_URL}haris.png`,
   linkedin: "https://www.linkedin.com/in/harisjamalkhan/",
   github: "https://github.com/HarisJamal28",
   about: [
