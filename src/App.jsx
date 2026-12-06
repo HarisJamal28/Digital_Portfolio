@@ -7,7 +7,7 @@ import Experience from "./components/Experience.jsx";
 import Projects from "./components/Projects.jsx";
 import Skills from "./components/Skills.jsx";
 import Contact from "./components/Contact.jsx";
-import Footer from "./components/Footer.jsx";
+// import Footer from "./components/Footer.jsx";
 import useEffects from "./hooks/useEffects.js";
 import useTheme from "./hooks/useTheme.js";
 
@@ -27,7 +27,7 @@ export default function App() {
         <Skills />
         <Contact />
       </main>
-      <Footer />
+      {/* <Footer /> */}
     </>
   );
 }
